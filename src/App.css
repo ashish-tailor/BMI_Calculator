@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Changed to .App to match your React component */
+.App {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center; /* Centers vertically */
+  min-height: 100vh; /* Uses full screen height */
+  background-color: #f5f5f5;
+  font-family: sans-serif;
+}
+
+.container {
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px; /* Responsive width */
+  background-color: #354665;
+  color: white; /* Makes text readable inside the dark container */
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn {
+  flex: 1; /* Makes buttons equal width */
+  font-size: 1rem;
+  padding: 12px 0;
+  background-color: #0077ee;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #005fbc;
+}
+
+.btn-outline {
+  background-color: #ededed;
+  color: #000;
+}
+
+/* Fixed the text color so it is visible on the dark blue background */
+.center {
+  text-align: center;
+  margin-top: 24px;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #ffffff;
+}
